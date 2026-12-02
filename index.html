@@ -3,84 +3,156 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FUN HUB AND SPORTS - Football, Jokes & Trending News in Kenya</title>
-<meta name="description" content="FUN HUB AND SPORTS - Kenya's fun hub: Football news, jokes, memes and trending stories daily.">
+<title>FUN HUB AND SPORTS - Football News, Jokes & Trending in Kenya</title>
+<meta name="description" content="FUN HUB AND SPORTS - Kenya's hub for football news, jokes, trending stories and money tips. Updated daily.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f4f4;color:#111}
-header{background:#0a0a0a;color:#fff;padding:18px 12px;text-align:center;position:sticky;top:0;z-index:10}
-header h1{font-size:26px;line-height:1.2} header h1 span{color:#ffcc00}
-header p{font-size:13px;opacity:.85;margin-top:5px}
-nav{display:flex;justify-content:center;gap:8px;padding:10px;background:#ffcc00;flex-wrap:wrap}
+header{background:#0a0a0a;color:#fff;padding:20px 10px;text-align:center}
+header h1{font-size:28px;line-height:1.2}
+header h1 span{color:#ffcc00}
+header p{color:#ccc;font-size:14px;margin-top:6px}
+nav{display:flex;justify-content:center;gap:8px;padding:12px;background:#ffcc00;flex-wrap:wrap;position:sticky;top:0;z-index:10}
 nav a{background:#111;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-size:14px;font-weight:bold}
-.hero{background:#000;color:#fff;text-align:center;padding:32px 15px}
-.hero h2{font-size:24px} .hero p{margin:12px 0;font-size:15px} .hero button{background:#ffcc00;border:0;padding:13px 22px;border-radius:25px;font-weight:bold;font-size:16px}
-.ad{background:#fff;border:2px dashed #999;text-align:center;padding:22px 12px;margin:15px;border-radius:10px;color:#777;font-size:13px;line-height:1.6}
-.section{padding:15px} .section h2{margin-bottom:12px;font-size:20px}
+nav a:hover{background:#333}
+.wrap{max-width:900px;margin:0 auto;padding:10px}
+.hero{background:#111;color:#fff;padding:22px;border-radius:14px;margin:12px 0;text-align:center}
+.hero h2{font-size:22px}
+.hero h2 span{color:#ffcc00}
+.hero p{margin-top:8px;color:#ddd;font-size:14px}
+.hero a{display:inline-block;margin-top:14px;background:#ffcc00;color:#111;padding:11px 22px;border-radius:25px;text-decoration:none;font-weight:bold}
+.section{background:#fff;margin:14px 0;padding:18px;border-radius:12px}
+.section h2{font-size:20px;margin-bottom:12px;border-left:5px solid #ffcc00;padding-left:10px}
+.card{border:1px solid #eee;border-radius:10px;padding:14px;margin-bottom:12px}
+.card h3{font-size:17px;line-height:1.4}
+.card p{font-size:14px;color:#444;line-height:1.6;margin-top:6px}
+.badge{display:inline-block;background:#ffcc00;color:#111;font-size:11px;font-weight:bold;padding:4px 8px;border-radius:10px;margin-bottom:7px}
+.badge.green{background:#22c55e;color:#fff}
+.badge.red{background:#ef4444;color:#fff}
+.badge.blue{background:#3b82f6;color:#fff}
+.joke-box{background:#fffbe6;border:2px dashed #ffcc00;padding:18px;border-radius:12px;text-align:center;margin:14px 0}
+.joke-box p{font-size:18px;font-weight:bold;line-height:1.5}
+.joke-box button{margin-top:12px;background:#111;color:#ffcc00;border:0;padding:11px 22px;border-radius:25px;font-weight:bold;cursor:pointer}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}}
-.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1)}
-.card img{width:100%;height:150px;object-fit:cover}
-.card div{padding:13px} .card h3{font-size:16px;margin-bottom:6px;line-height:1.3} .card p{font-size:13px;color:#555;line-height:1.5}
-.tag{display:inline-block;background:#ffcc00;padding:3px 9px;border-radius:10px;font-size:11px;font-weight:bold;margin-bottom:7px}
-.joke-box{background:#fff;padding:22px 15px;border-radius:12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.1)}
-.joke-box p{font-size:18px;margin:15px 0;min-height:65px;line-height:1.5}
-.joke-box button{background:#111;color:#ffcc00;border:0;padding:12px 22px;border-radius:25px;font-weight:bold;font-size:15px}
-footer{background:#111;color:#fff;text-align:center;padding:22px 12px;font-size:13px;line-height:1.6;margin-top:10px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}header h1{font-size:24px}}
+footer{background:#111;color:#fff;text-align:center;padding:22px 12px;font-size:14px;line-height:1.8}
+footer a{color:#ffcc00;text-decoration:none;font-weight:bold}
+footer a:hover{text-decoration:underline}
+.small{font-size:12px;color:#aaa}
 </style>
 </head>
 <body>
 
-<header><h1>FUN HUB <span>AND SPORTS</span></h1><p>Kenya's Fun Hub - Football • Jokes • Trending Daily</p></header>
-<nav><a href="#football">⚽ Football</a><a href="#jokes">😂 Jokes</a><a href="#trending">🔥 Trending</a><a href="#money">💰 Make Money</a></nav>
+<header>
+<h1>FUN HUB <span>AND SPORTS</span></h1>
+<p>Football News • Jokes • Trending in Kenya • Updated Daily</p>
+</header>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a href="privacy.html">Privacy Policy</a>
+</nav>
+
+<div class="wrap">
 
 <div class="hero">
-<h2>Welcome to FUN HUB AND SPORTS!</h2>
-<p>Your daily dose of football, laughs & Kenyan trending stories.</p>
-<button onclick="document.getElementById('jokes').scrollIntoView()">Get a Joke 😂</button>
+<h2>Welcome to <span>FUN HUB AND SPORTS</span></h2>
+<p>Your daily dose of football, laughter and what's trending in Kenya. Come back every day for fresh stories.</p>
+<a href="#football">⚽ Read Today's Football News</a>
 </div>
 
-<div class="ad">📢 GOOGLE AD HERE - AdSense Top Banner<br>Replace this box with your Google AdSense code later</div>
+<div class="section" id="football">
+<h2>⚽ Football News Today</h2>
 
-<div class="section" id="football"><h2>⚽ Football News Today</h2>
+<div class="card">
+<span class="badge">PREMIER LEAGUE</span>
+<h3>Arsenal vs Man City: Big Game This Weekend - Who Will Win?</h3>
+<p>Arsenal are in great form at home, but Man City never give up. Fans are expecting goals, drama and a late winner. Our prediction: A draw with goals, 2-2. What is your prediction? Drop it in the comments on our socials.</p>
+</div>
+
+<div class="card">
+<span class="badge green">KENYA</span>
+<h3>Harambee Stars: Kenya's Hope For AFCON Qualifiers</h3>
+<p>Harambee Stars are preparing for their next big qualifier. The coach says the team is ready and the new young players are hungry. Kenyans are hoping for a win to keep the dream alive. We will update you with team news and starting lineup.</p>
+</div>
+
+<div class="card">
+<span class="badge red">TRANSFER NEWS</span>
+<h3>Transfer Rumours: Big Striker Linked With Man United Move</h3>
+<p>Rumours are heating up! A top striker in Europe is reportedly on Man United's list. No official deal yet, but talks are said to be ongoing. Stay here - we will confirm when it is official, not just rumours.</p>
+</div>
+
+<div class="card">
+<span class="badge blue">PREDICTION</span>
+<h3>Weekend Predictions: Chelsea, Liverpool & Gor Mahia</h3>
+<p>Chelsea to win at home 2-1, Liverpool to win away 3-1, and Gor Mahia to continue their strong run in the FKF Premier League with a narrow 1-0 win. Football is unpredictable - anything can happen!</p>
+</div>
+
+<div class="card">
+<span class="badge">CHAMPIONS LEAGUE</span>
+<h3>Champions League: Real Madrid Show Why They Are Kings Again</h3>
+<p>Real Madrid did it again in Europe. Late goals, big moments, and Bellingham magic. Fans are already calling them favourites for the trophy this season. Do you agree?</p>
+</div>
+
+<div class="card">
+<span class="badge green">LOCAL FOOTBALL</span>
+<h3>Gor Mahia vs AFC Leopards: Mashemeji Derby Fever Is Back</h3>
+<p>The biggest derby in Kenya is back! Gor Mahia vs AFC Leopards always brings noise, colour and drama. Tickets are expected to sell out fast. Who are you supporting in this one?</p>
+</div>
+</div>
+
+<div class="joke-box">
+<h2>😂 Joke of the Day</h2>
+<p id="jokeText">Why did the footballer bring string to the game? Because he wanted to tie the score!</p>
+<button onclick="newJoke()">😂 New Joke</button>
+</div>
+
+<div class="section">
+<h2>🔥 Trending in Kenya</h2>
 <div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600"><div><span class="tag">PREMIER LEAGUE</span><h3>Arsenal vs Man City: Big Game This Weekend!</h3><p>Who will win? Arteta says his team is ready. Fans are already arguing on WhatsApp.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600"><div><span class="tag">GOR MAHIA</span><h3>Gor Mahia Wins Again - Fans Celebrate in Nairobi</h3><p>K'Ogalo shows why they are the kings of Kenyan football. Highlights inside.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600"><div><span class="tag">TRANSFERS</span><h3>Kenyan Star Linked With Move To Europe</h3><p>Scouts are watching. Could this be the next big Kenyan export?</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600"><div><span class="tag">FOOTBALL TIPS</span><h3>Today's Football Predictions</h3><p>3 safe games for today. Check form, not just names!</p></div></div>
-</div></div>
+<div class="card"><span class="badge red">TRENDING</span><h3>Kenya's Viral Dance Challenge Takes Over TikTok</h3><p>Everyone is doing it - from Nairobi to Mombasa. The new dance challenge has millions of views. Have you tried it yet?</p></div>
+<div class="card"><span class="badge">VIRAL</span><h3>Matatu Culture: The Funniest Matatu Names in Nairobi</h3><p>From "Money Maker" to "No Pain No Gain", Nairobi matatus have the funniest names. Which one is your favourite?</p></div>
+<div class="card"><span class="badge blue">MONEY</span><h3>5 Side Hustles Kenyans Are Doing in 2026</h3><p>1. Content creation 2. Selling on WhatsApp 3. Freelancing 4. Football betting tips pages 5. Small mitumba business. Which one have you tried?</p></div>
+<div class="card"><span class="badge green">LIFESTYLE</span><h3>Why Ugali + Sukuma Still Beats Pizza in Kenya</h3><p>Let us be honest. No pizza can beat a hot plate of ugali, sukuma wiki and nyama choma on a Sunday. Agree or disagree?</p></div>
+</div>
+</div>
 
-<div class="ad">📢 GOOGLE AD HERE - AdSense Middle Ad<br>Replace this box with your Google AdSense code later</div>
+<div class="section">
+<h2>💰 Make Money Online - Simple Tips</h2>
+<div class="card"><h3>Start With What You Have - Your Phone</h3><p>You don't need a laptop to start. Many Kenyans make money with just a phone: posting videos, managing pages for shops, and selling products on WhatsApp. Start small, be consistent for 90 days.</p></div>
+<div class="card"><h3>Don't Fall For Quick Rich Schemes</h3><p>If someone says "send 1000 to get 10000", run! Real money takes work. Learn a skill, build an audience, then money will follow.</p></div>
+</div>
 
-<div class="section" id="jokes"><h2>😂 Joke Generator - Press For Laugh</h2>
-<div class="joke-box"><p id="jokeText">Why did the chicken cross the road in Nairobi? To avoid traffic on Thika Road!</p><button onclick="newJoke()">😂 New Joke</button></div></div>
+<div class="section">
+<h2>📩 Never Miss A Story</h2>
+<p style="font-size:14px;line-height:1.6;color:#444">Bookmark this site and share it with your friends. New football news, jokes and trending stories every day. Follow us and come back tomorrow!</p>
+</div>
 
-<div class="section" id="trending"><h2>🔥 Trending in Kenya Today</h2>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600"><div><span class="tag">TRENDING</span><h3>New Kenyan Song Taking Over TikTok</h3><p>Everyone is dancing to it. Have you heard it yet?</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600"><div><span class="tag">MONEY</span><h3>How Kenyans Are Making Money With Phones in 2026</h3><p>5 real ways, no scams. Number 3 will surprise you.</p></div></div>
-</div></div>
+</div>
 
-<div class="section" id="money"><h2>💰 Make Money Online</h2><div class="card"><div><h3>Want to earn with FUN HUB AND SPORTS?</h3><p>Share our articles on WhatsApp. More visitors = more Google money. Follow us daily for new stories!</p></div></div></div>
-
-<div class="ad">📢 GOOGLE AD HERE - AdSense Bottom Ad<br>Replace this box with your Google AdSense code later</div>
-
-<footer>© 2026 FUN HUB AND SPORTS<br>All Rights Reserved</footer>
+<footer>
+© 2026 FUN HUB AND SPORTS<br>
+<a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a>
+<br><span class="small">Made with ❤️ in Kenya for football lovers</span>
+</footer>
 
 <script>
 const jokes=[
-"Why did the chicken cross Thika Road? To avoid traffic!",
-"My phone is like my ex - always low battery and full of drama.",
-"Kenyan matatu: Where 14 seats fit 25 people and a goat.",
-"Why do Kenyans love football? Because even our problems need 90 minutes!",
-"My M-Pesa balance is like my love life - always on 0.",
-"Teacher: Why are you late? Me: Traffic!",
-"Why did the Arsenal fan bring a ladder? To see the trophy cabinet - it's empty!",
-"Kenyan mum: If I slap you, Google will say 'Did you mean: slap?'",
-"Why is WiFi like a Kenyan politician? It promises speed but disappears!",
-"My girlfriend said 'I need space'. I gave her Safaricom bundles."
+"Why did the footballer bring string to the game? Because he wanted to tie the score!",
+"Why did the chicken join the football team? To get to the other side of the pitch!",
+"My wife told me to stop impersonating a flamingo. I had to put my foot down.",
+"Why do Kenyan footballers make great comedians? Because they always deliver a punchline!",
+"What do you call a fish without eyes? A fsh!",
+"Why did the goalkeeper bring a ladder? He heard the stakes were high!",
+"Why did the scarecrow win an award? Because he was outstanding in his field!"
 ];
-function newJoke(){document.getElementById('jokeText').innerText=jokes[Math.floor(Math.random()*jokes.length)]}
+function newJoke(){
+let r=Math.floor(Math.random()*jokes.length);
+document.getElementById('jokeText').innerText=jokes[r];
+}
 </script>
+
 </body>
 </html>
